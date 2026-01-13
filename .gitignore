@@ -1,0 +1,26 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# SSH keys / certs
+*.pem
+*.ppk
+*.key
+*.crt
+
+# Logs
+*.log
+
+# OS junk
+Thumbs.db
+.DS_Store
